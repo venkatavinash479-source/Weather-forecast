@@ -1,0 +1,187 @@
+.page{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0f172a;
+}
+
+/* APP CONTAINER */
+.phone{
+width:380px;
+max-width:90%;
+background:#111827;
+border-radius:40px;
+padding:20px;
+color:white;
+box-shadow:0 30px 60px rgba(0,0,0,0.6);
+}
+
+/* SEARCH */
+.top-bar{
+display:flex;
+gap:10px;
+}
+
+.top-bar input{
+flex:1;
+padding:10px 15px;
+border-radius:30px;
+border:none;
+background:#1f2933;
+color:white;
+outline:none;
+}
+
+.top-bar button{
+background:#ec4899;
+border:none;
+padding:10px 14px;
+border-radius:50%;
+color:white;
+cursor:pointer;
+}
+
+/* HISTORY */
+.history{
+width:100%;
+margin:8px 0;
+padding:8px;
+border-radius:10px;
+background:#1f2933;
+color:white;
+}
+
+/* MAIN CARD */
+.main-card{
+background:linear-gradient(135deg,#ec4899,#f97316);
+border-radius:30px;
+padding:20px;
+}
+
+#temp{
+font-size:60px;
+font-weight:bold;
+}
+
+.toggle{
+background:black;
+padding:5px 12px;
+border-radius:20px;
+font-size:12px;
+margin-top:5px;
+}
+
+.main-icon{
+width:130px;
+animation:float 3s infinite;
+}
+
+/* TITLES */
+.title{
+margin:10px 0;
+font-weight:bold;
+}
+
+/* HOURLY */
+.hourly{
+display:flex;
+gap:10px;
+overflow-x:auto;
+}
+
+.hour-card{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:20px;
+min-width:95px;
+text-align:center;
+animation:fadeUp .6s ease forwards;
+}
+
+.hour-card img{
+width:55px;
+margin:auto;
+animation:float 2s infinite;
+}
+
+/* 5 DAY */
+.five-day{
+display:flex;
+gap:10px;
+margin-top:5px;
+}
+
+.day-card{
+background:#1f2933;
+padding:10px;
+border-radius:15px;
+width:75px;
+text-align:center;
+animation:fadeUp .6s ease forwards;
+}
+
+.day-card img{
+width:50px;
+margin:auto;
+}
+
+/* WEATHER BACKGROUND */
+.rain{
+background:url("https://i.imgur.com/NM6VJ6G.gif");
+background-size:cover;
+}
+
+.sunny{
+background:linear-gradient(135deg,#fbbf24,#f97316);
+animation:pulse 4s infinite;
+}
+
+.cloudy{
+background:linear-gradient(135deg,#64748b,#1f2933);
+}
+
+/* ANIMATIONS */
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+@keyframes fadeUp{
+0%{opacity:0;transform:translateY(20px)}
+100%{opacity:1;transform:translateY(0)}
+}
+
+@keyframes pulse{
+0%{filter:brightness(1)}
+50%{filter:brightness(1.2)}
+100%{filter:brightness(1)}
+}
+/* horizontal scroll */
+.hourly,
+.days{
+display:flex;
+gap:12px;
+overflow-x:auto;
+scroll-behavior:smooth;
+padding-bottom:10px;
+}
+
+.hourly::-webkit-scrollbar,
+.days::-webkit-scrollbar{
+height:6px;
+}
+
+.hourly::-webkit-scrollbar-thumb,
+.days::-webkit-scrollbar-thumb{
+background:#38bdf8;
+border-radius:10px;
+}
+/* ERROR MESSAGE */
+.error{
+  color:#f87171;
+  font-size:14px;
+  margin:6px 0;
+  min-height:18px;
+}
